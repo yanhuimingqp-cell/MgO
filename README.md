@@ -1,4 +1,4 @@
-# 👋 你好，我是闫辉明 (MgO)
+# 👋 你好，我是MgO
 
 <div align="center">
 
